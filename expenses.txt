@@ -1,0 +1,9 @@
+food|100.0|Other|Unknown
+food|100.0|Food|2026-12-03
+breakfast|100.0|Food|2026-12-03
+f|100.0|Food|2026-12-03
+breakfast|100.0|Food|2026-12-03
+bus|50.0|Transport|2026-12-03
+food|100.0|Food|2026-12-03
+food|80.0|Food|2026-12-03
+food|50.0|Food|2026-12-03
